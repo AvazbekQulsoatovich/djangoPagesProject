@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>base</title>
+    </head>
+
+    <body>
+        <head>
+            <a href="{% url 'home'%}">bosh sahifa</a>
+                <a href="{% url 'about'%}">sayt haqida</a>
+                 <a href="{% url 'foo'%}"> foo</a>
+        </head>
+        <h1>Bosh sahifa</h1>
+        {% block content%}
+
+        {% endblock content%}
+    </body>
+</html>
